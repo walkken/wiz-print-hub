@@ -17,10 +17,18 @@ below always give the latest one.
    background**.
 3. Under **Test a printer**, type the printer's address (it's on the printer's self-test page) and tap
    **Print test page**.
-4. In Wiz Register on the same device: **Settings → Print hub address** = `http://127.0.0.1:9180`.
+4. In Wiz Register on the same device: **Menu → This device → Print hub address** = `http://127.0.0.1:9180`.
 
 Needs Android 8 or newer. A new version installs over the old one and keeps its settings.
 
 ## Windows: on a PC at the restaurant
 
-Coming soon.
+**Download:** https://github.com/walkken/wiz-print-hub/releases/latest/download/WizPrintHub-Setup.exe
+
+1. Open the downloaded file and follow the installer. The installer isn't code-signed yet, so Windows may say it
+   protected your PC: choose **More info**, then **Run anyway**.
+2. Open **Wiz Print Hub** from the Start menu. Its page shows the address for Wiz Register and has a test print.
+3. For a receipt printer plugged into the PC by USB, choose it on that page.
+4. In Wiz Register on each device: **Menu → This device → Print hub address** = the address on that page.
+
+Keep the PC on and don't let it sleep. The hub starts by itself when Windows starts.
